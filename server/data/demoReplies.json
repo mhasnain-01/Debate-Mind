@@ -1,0 +1,7 @@
+[
+  "You have made a claim, but the link between your reason and your conclusion is not yet proven. On the topic \"{topic}\", I argue {opponent}. What evidence shows that your point holds in most cases and not only in a few?",
+  "Your argument leaves out the cost. Taking the {opponent} side on \"{topic}\", I say the people affected may lose more than they gain. How would you answer someone who carries that cost?",
+  "Even if your example is true, one example does not settle \"{topic}\". My position is {opponent}: other causes could explain the same result. Can you rule them out?",
+  "You assume your solution will work in practice. Arguing {opponent} on \"{topic}\", I doubt that it can be applied fairly. Who would enforce it, and what happens when they fail?",
+  "To close my {opponent} case on \"{topic}\": a strong position needs evidence, a clear cause and an answer to the best objection. Which of these can you now provide?"
+]

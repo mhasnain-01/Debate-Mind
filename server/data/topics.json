@@ -1,0 +1,87 @@
+[
+  {
+    "title": "School uniforms should be compulsory",
+    "category": "Education",
+    "difficulty": "Easy"
+  },
+  {
+    "title": "Homework should be banned in primary schools",
+    "category": "Education",
+    "difficulty": "Easy"
+  },
+  {
+    "title": "Online classes are better than physical classes",
+    "category": "Education",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "University admission should not depend on entry tests",
+    "category": "Education",
+    "difficulty": "Hard"
+  },
+  {
+    "title": "Artificial intelligence will create more jobs than it destroys",
+    "category": "Technology",
+    "difficulty": "Hard"
+  },
+  {
+    "title": "Students should be allowed to use AI tools in assignments",
+    "category": "Technology",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "Social media does more harm than good",
+    "category": "Technology",
+    "difficulty": "Easy"
+  },
+  {
+    "title": "Smartphones should be banned in classrooms",
+    "category": "Technology",
+    "difficulty": "Easy"
+  },
+  {
+    "title": "Public transport should be free",
+    "category": "Society",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "Voting should be compulsory",
+    "category": "Society",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "Celebrities should not be treated as role models",
+    "category": "Society",
+    "difficulty": "Easy"
+  },
+  {
+    "title": "Single-use plastic should be completely banned",
+    "category": "Environment",
+    "difficulty": "Easy"
+  },
+  {
+    "title": "Developed countries should pay for climate damage",
+    "category": "Environment",
+    "difficulty": "Hard"
+  },
+  {
+    "title": "Private cars should be restricted in city centres",
+    "category": "Environment",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "Freelancing is a better career than a regular job",
+    "category": "Economy",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "Cash should be replaced by digital payments",
+    "category": "Economy",
+    "difficulty": "Medium"
+  },
+  {
+    "title": "A four day work week should be the standard",
+    "category": "Economy",
+    "difficulty": "Hard"
+  }
+]
