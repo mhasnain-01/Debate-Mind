@@ -2,11 +2,21 @@ import { useEffect, useRef, useState } from 'react';
 
 const Recognition = window.SpeechRecognition || window.webkitSpeechRecognition;
 
-// Turns microphone speech into text and passes each finished sentence to onText.
+// Turns speech into text. onText gets the live text while the person is still speaking.
 export function useSpeechInput(onText) {
   const [listening, setListening] = useState(false);
   const [error, setError] = useState('');
   const recognitionRef = useRef(null);
+
+  // abort() stops the microphone and ignores any words still on the way.
+  function abort() {
+    const recognition = recognitionRef.current;
+    if (!recognition) return;
+    recognition.onresult = recognition.onerror = recognition.onend = null;
+    recognition.abort();
+    recognitionRef.current = null;
+    setListening(false);
+  }
 
   useEffect(() => () => recognitionRef.current?.abort(), []);
 
@@ -14,10 +24,11 @@ export function useSpeechInput(onText) {
     const recognition = new Recognition();
     recognition.lang = 'en-US';
     recognition.continuous = true;
+    recognition.interimResults = true; // send words while the person is still speaking
     recognition.onresult = (event) => {
-      for (let i = event.resultIndex; i < event.results.length; i++) {
-        if (event.results[i].isFinal) onText(event.results[i][0].transcript.trim());
-      }
+      let text = '';
+      for (let i = 0; i < event.results.length; i++) text += event.results[i][0].transcript;
+      onText(text.trim());
     };
     recognition.onerror = (event) => {
       const messages = {
@@ -36,5 +47,5 @@ export function useSpeechInput(onText) {
 
   const stop = () => recognitionRef.current?.stop();
 
-  return { supported: Boolean(Recognition), listening, error, start, stop };
+  return { supported: Boolean(Recognition), listening, error, start, stop, abort };
 }
