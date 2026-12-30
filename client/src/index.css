@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #17163b;
+  --color-paper: #f7f5ef;
+  --color-brand: #4338ca;
+  --color-accent: #f59e0b;
+  --font-display: Georgia, 'Times New Roman', serif;
+}
+
+body {
+  @apply bg-paper text-ink antialiased;
+}
+
+/* Shared button shape, reused by the two button styles below. */
+@utility btn {
+  @apply inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-semibold transition disabled:cursor-not-allowed disabled:opacity-50;
+}
+
+@layer components {
+  .card { @apply rounded-2xl border border-ink/10 bg-white p-5 shadow-sm; }
+  .btn-primary { @apply btn bg-brand text-white hover:bg-ink; }
+  .btn-light { @apply btn border border-ink/15 bg-white hover:border-brand hover:text-brand; }
+  .field { @apply w-full rounded-lg border border-ink/15 bg-white p-3 outline-none focus:border-brand focus:ring-2 focus:ring-brand/20; }
+}
